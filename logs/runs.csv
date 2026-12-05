@@ -94,3 +94,4 @@ run_date,started_at_utc,duration_s,status,forecast_rows,flood_rows,archive_rows,
 2026-12-03,2026-12-02T17:12:09+00:00,15.9,ok,36890,6076,115041,63270,freshness=pass;coverage=pass;null_share=pass;ranges=pass
 2026-12-04,2026-12-03T21:17:45+00:00,19.9,ok,37324,6076,115506,63270,freshness=pass;coverage=pass;null_share=pass;ranges=pass
 2026-12-04,2026-12-04T10:53:42+00:00,20.6,ok,37324,6076,115506,63270,freshness=pass;coverage=pass;null_share=pass;ranges=pass
+2026-12-05,2026-12-05T03:16:31+00:00,23.4,ok,37758,6076,115971,63270,freshness=pass;coverage=pass;null_share=pass;ranges=pass
