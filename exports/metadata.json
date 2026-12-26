@@ -1,9 +1,9 @@
 {
-  "run_date": "2026-12-25",
-  "generated_at_utc": "2026-12-25T02:04:39+00:00",
+  "run_date": "2026-12-26",
+  "generated_at_utc": "2026-12-26T01:59:33+00:00",
   "dashboard_rows": 63270,
-  "latest_observed_date": "2026-12-20",
-  "forecast_through": "2026-12-31",
+  "latest_observed_date": "2026-12-21",
+  "forecast_through": "2027-01-01",
   "active_grid_points": 31,
   "gates": {
     "freshness": "pass",
