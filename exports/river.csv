@@ -1,435 +1,435 @@
 run_date,grid_id,date,source,river_discharge,river_discharge_max,cities_served
-2026-12-30,g0003,2026-12-23,past,0.01,0.02,Muntinlupa
-2026-12-30,g0003,2026-12-24,past,0.01,0.35,Muntinlupa
-2026-12-30,g0003,2026-12-25,past,0.0,0.0,Muntinlupa
-2026-12-30,g0003,2026-12-26,past,0.0,0.0,Muntinlupa
-2026-12-30,g0003,2026-12-27,past,0.01,0.35,Muntinlupa
-2026-12-30,g0003,2026-12-28,past,0.44,0.79,Muntinlupa
-2026-12-30,g0003,2026-12-29,past,0.14,1.12,Muntinlupa
-2026-12-30,g0003,2026-12-30,forecast,0.06,0.08,Muntinlupa
-2026-12-30,g0003,2026-12-31,forecast,0.04,0.05,Muntinlupa
-2026-12-30,g0003,2027-01-01,forecast,0.02,0.03,Muntinlupa
-2026-12-30,g0003,2027-01-02,forecast,0.02,0.02,Muntinlupa
-2026-12-30,g0003,2027-01-03,forecast,0.01,0.18,Muntinlupa
-2026-12-30,g0003,2027-01-04,forecast,0.02,3.92,Muntinlupa
-2026-12-30,g0003,2027-01-05,forecast,0.12,3.04,Muntinlupa
-2026-12-30,g0102,2026-12-23,past,0.0,0.0,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2026-12-24,past,0.0,0.05,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2026-12-25,past,0.0,0.0,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2026-12-26,past,0.0,0.0,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2026-12-27,past,0.0,0.0,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2026-12-28,past,0.27,0.52,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2026-12-29,past,0.04,0.2,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2026-12-30,forecast,0.02,0.02,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2026-12-31,forecast,0.02,0.02,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2027-01-01,forecast,0.01,0.01,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2027-01-02,forecast,0.01,0.01,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2027-01-03,forecast,0.01,0.12,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2027-01-04,forecast,0.0,6.14,"Las Piñas, Muntinlupa"
-2026-12-30,g0102,2027-01-05,forecast,0.05,4.13,"Las Piñas, Muntinlupa"
-2026-12-30,g0103,2026-12-23,past,0.0,0.0,Muntinlupa
-2026-12-30,g0103,2026-12-24,past,0.03,0.1,Muntinlupa
-2026-12-30,g0103,2026-12-25,past,0.0,0.0,Muntinlupa
-2026-12-30,g0103,2026-12-26,past,0.02,0.04,Muntinlupa
-2026-12-30,g0103,2026-12-27,past,0.03,0.1,Muntinlupa
-2026-12-30,g0103,2026-12-28,past,0.02,0.12,Muntinlupa
-2026-12-30,g0103,2026-12-29,past,0.02,0.08,Muntinlupa
-2026-12-30,g0103,2026-12-30,forecast,0.15,0.16,Muntinlupa
-2026-12-30,g0103,2026-12-31,forecast,0.15,0.19,Muntinlupa
-2026-12-30,g0103,2027-01-01,forecast,0.16,0.19,Muntinlupa
-2026-12-30,g0103,2027-01-02,forecast,0.04,0.16,Muntinlupa
-2026-12-30,g0103,2027-01-03,forecast,0.13,0.25,Muntinlupa
-2026-12-30,g0103,2027-01-04,forecast,0.05,0.72,Muntinlupa
-2026-12-30,g0103,2027-01-05,forecast,0.03,7.24,Muntinlupa
-2026-12-30,g0201,2026-12-23,past,0.04,0.08,Las Piñas
-2026-12-30,g0201,2026-12-24,past,0.03,0.14,Las Piñas
-2026-12-30,g0201,2026-12-25,past,0.0,0.01,Las Piñas
-2026-12-30,g0201,2026-12-26,past,0.0,0.07,Las Piñas
-2026-12-30,g0201,2026-12-27,past,0.02,0.12,Las Piñas
-2026-12-30,g0201,2026-12-28,past,0.17,0.45,Las Piñas
-2026-12-30,g0201,2026-12-29,past,0.08,0.26,Las Piñas
-2026-12-30,g0201,2026-12-30,forecast,0.02,0.05,Las Piñas
-2026-12-30,g0201,2026-12-31,forecast,0.02,0.03,Las Piñas
-2026-12-30,g0201,2027-01-01,forecast,0.01,0.02,Las Piñas
-2026-12-30,g0201,2027-01-02,forecast,0.01,0.03,Las Piñas
-2026-12-30,g0201,2027-01-03,forecast,0.0,0.12,Las Piñas
-2026-12-30,g0201,2027-01-04,forecast,0.03,3.99,Las Piñas
-2026-12-30,g0201,2027-01-05,forecast,0.13,3.54,Las Piñas
-2026-12-30,g0202,2026-12-23,past,0.0,0.0,"Las Piñas, Parañaque"
-2026-12-30,g0202,2026-12-24,past,0.0,0.05,"Las Piñas, Parañaque"
-2026-12-30,g0202,2026-12-25,past,0.0,0.0,"Las Piñas, Parañaque"
-2026-12-30,g0202,2026-12-26,past,0.0,0.0,"Las Piñas, Parañaque"
-2026-12-30,g0202,2026-12-27,past,0.0,0.0,"Las Piñas, Parañaque"
-2026-12-30,g0202,2026-12-28,past,0.27,0.52,"Las Piñas, Parañaque"
-2026-12-30,g0202,2026-12-29,past,0.04,0.2,"Las Piñas, Parañaque"
-2026-12-30,g0202,2026-12-30,forecast,0.02,0.02,"Las Piñas, Parañaque"
-2026-12-30,g0202,2026-12-31,forecast,0.02,0.02,"Las Piñas, Parañaque"
-2026-12-30,g0202,2027-01-01,forecast,0.01,0.01,"Las Piñas, Parañaque"
-2026-12-30,g0202,2027-01-02,forecast,0.01,0.01,"Las Piñas, Parañaque"
-2026-12-30,g0202,2027-01-03,forecast,0.01,0.12,"Las Piñas, Parañaque"
-2026-12-30,g0202,2027-01-04,forecast,0.0,6.14,"Las Piñas, Parañaque"
-2026-12-30,g0202,2027-01-05,forecast,0.05,4.13,"Las Piñas, Parañaque"
-2026-12-30,g0203,2026-12-23,past,0.0,0.0,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2026-12-24,past,0.03,0.1,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2026-12-25,past,0.0,0.0,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2026-12-26,past,0.02,0.04,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2026-12-27,past,0.03,0.1,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2026-12-28,past,0.02,0.12,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2026-12-29,past,0.02,0.08,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2026-12-30,forecast,0.15,0.16,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2026-12-31,forecast,0.15,0.19,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2027-01-01,forecast,0.16,0.19,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2027-01-02,forecast,0.04,0.16,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2027-01-03,forecast,0.13,0.25,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2027-01-04,forecast,0.05,0.72,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0203,2027-01-05,forecast,0.03,7.24,"Muntinlupa, Parañaque, Taguig"
-2026-12-30,g0302,2026-12-23,past,0.01,0.02,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2026-12-24,past,0.0,0.02,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2026-12-25,past,0.0,0.0,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2026-12-26,past,0.0,0.01,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2026-12-27,past,0.0,0.02,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2026-12-28,past,0.02,0.05,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2026-12-29,past,0.0,0.02,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2026-12-30,forecast,0.0,0.01,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2026-12-31,forecast,0.0,0.03,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2027-01-01,forecast,0.0,0.03,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2027-01-02,forecast,0.0,0.02,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2027-01-03,forecast,0.0,0.02,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2027-01-04,forecast,0.0,0.99,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0302,2027-01-05,forecast,0.02,2.85,"Las Piñas, Parañaque, Pasay City"
-2026-12-30,g0303,2026-12-23,past,43.26,43.57,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2026-12-24,past,42.65,42.95,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2026-12-25,past,41.85,41.85,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2026-12-26,past,41.07,41.17,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2026-12-27,past,40.02,40.3,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2026-12-28,past,39.83,40.02,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2026-12-29,past,39.83,40.02,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2026-12-30,forecast,39.27,39.55,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2026-12-31,forecast,38.63,38.9,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2027-01-01,forecast,37.99,38.17,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2027-01-02,forecast,37.46,37.64,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2027-01-03,forecast,36.84,37.11,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2027-01-04,forecast,36.24,42.15,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0303,2027-01-05,forecast,35.81,45.45,"Parañaque, Pasay City, Taguig"
-2026-12-30,g0304,2026-12-23,past,0.09,0.48,Taguig
-2026-12-30,g0304,2026-12-24,past,0.06,0.29,Taguig
-2026-12-30,g0304,2026-12-25,past,0.01,0.01,Taguig
-2026-12-30,g0304,2026-12-26,past,0.01,0.09,Taguig
-2026-12-30,g0304,2026-12-27,past,0.06,0.13,Taguig
-2026-12-30,g0304,2026-12-28,past,0.33,0.33,Taguig
-2026-12-30,g0304,2026-12-29,past,0.04,0.09,Taguig
-2026-12-30,g0304,2026-12-30,forecast,0.0,0.14,Taguig
-2026-12-30,g0304,2026-12-31,forecast,0.0,0.05,Taguig
-2026-12-30,g0304,2027-01-01,forecast,0.0,0.03,Taguig
-2026-12-30,g0304,2027-01-02,forecast,0.0,0.02,Taguig
-2026-12-30,g0304,2027-01-03,forecast,0.0,0.19,Taguig
-2026-12-30,g0304,2027-01-04,forecast,0.06,5.79,Taguig
-2026-12-30,g0304,2027-01-05,forecast,0.26,4.14,Taguig
-2026-12-30,g0402,2026-12-23,past,36.15,36.76,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2026-12-24,past,35.81,37.9,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2026-12-25,past,34.89,34.97,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2026-12-26,past,33.99,34.4,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2026-12-27,past,32.65,33.36,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2026-12-28,past,32.96,33.36,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2026-12-29,past,33.99,37.37,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2026-12-30,forecast,33.51,34.16,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2026-12-31,forecast,32.88,33.51,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2027-01-01,forecast,32.27,32.65,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2027-01-02,forecast,31.73,32.04,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2027-01-03,forecast,31.06,32.19,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2027-01-04,forecast,30.62,40.59,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0402,2027-01-05,forecast,30.48,49.12,"Makati, Manila, Parañaque, Pasay City"
-2026-12-30,g0403,2026-12-23,past,1.1,1.69,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2026-12-24,past,0.84,2.09,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2026-12-25,past,0.12,0.2,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2026-12-26,past,0.07,0.73,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2026-12-27,past,0.2,0.88,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2026-12-28,past,0.95,2.37,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2026-12-29,past,0.61,2.74,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2026-12-30,forecast,1.28,2.83,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2026-12-31,forecast,0.85,3.83,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2027-01-01,forecast,0.52,2.35,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2027-01-02,forecast,0.33,1.37,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2027-01-03,forecast,0.21,2.23,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2027-01-04,forecast,0.44,50.88,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0403,2027-01-05,forecast,2.08,71.11,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
-2026-12-30,g0404,2026-12-23,past,0.19,0.6,"Pasig, Taguig"
-2026-12-30,g0404,2026-12-24,past,0.12,0.43,"Pasig, Taguig"
-2026-12-30,g0404,2026-12-25,past,0.02,0.03,"Pasig, Taguig"
-2026-12-30,g0404,2026-12-26,past,0.01,0.22,"Pasig, Taguig"
-2026-12-30,g0404,2026-12-27,past,0.12,0.46,"Pasig, Taguig"
-2026-12-30,g0404,2026-12-28,past,0.55,1.03,"Pasig, Taguig"
-2026-12-30,g0404,2026-12-29,past,0.1,0.52,"Pasig, Taguig"
-2026-12-30,g0404,2026-12-30,forecast,0.02,0.23,"Pasig, Taguig"
-2026-12-30,g0404,2026-12-31,forecast,0.02,0.14,"Pasig, Taguig"
-2026-12-30,g0404,2027-01-01,forecast,0.01,0.12,"Pasig, Taguig"
-2026-12-30,g0404,2027-01-02,forecast,0.01,0.07,"Pasig, Taguig"
-2026-12-30,g0404,2027-01-03,forecast,0.0,0.26,"Pasig, Taguig"
-2026-12-30,g0404,2027-01-04,forecast,0.16,5.43,"Pasig, Taguig"
-2026-12-30,g0404,2027-01-05,forecast,0.58,6.46,"Pasig, Taguig"
-2026-12-30,g0501,2026-12-23,past,31.96,32.81,Manila
-2026-12-30,g0501,2026-12-24,past,32.5,33.91,Manila
-2026-12-30,g0501,2026-12-25,past,30.62,31.06,Manila
-2026-12-30,g0501,2026-12-26,past,29.48,30.77,Manila
-2026-12-30,g0501,2026-12-27,past,27.38,29.2,Manila
-2026-12-30,g0501,2026-12-28,past,28.11,28.92,Manila
-2026-12-30,g0501,2026-12-29,past,30.7,33.51,Manila
-2026-12-30,g0501,2026-12-30,forecast,32.42,34.24,Manila
-2026-12-30,g0501,2026-12-31,forecast,31.43,34.73,Manila
-2026-12-30,g0501,2027-01-01,forecast,30.55,32.88,Manila
-2026-12-30,g0501,2027-01-02,forecast,29.76,31.58,Manila
-2026-12-30,g0501,2027-01-03,forecast,28.99,34.08,Manila
-2026-12-30,g0501,2027-01-04,forecast,28.58,58.98,Manila
-2026-12-30,g0501,2027-01-05,forecast,29.48,73.13,Manila
-2026-12-30,g0502,2026-12-23,past,36.15,36.76,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2026-12-24,past,35.81,37.9,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2026-12-25,past,34.89,34.97,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2026-12-26,past,33.99,34.4,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2026-12-27,past,32.65,33.36,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2026-12-28,past,32.96,33.36,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2026-12-29,past,33.99,37.37,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2026-12-30,forecast,33.51,34.16,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2026-12-31,forecast,32.88,33.51,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2027-01-01,forecast,32.27,32.65,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2027-01-02,forecast,31.73,32.04,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2027-01-03,forecast,31.06,32.19,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2027-01-04,forecast,30.62,40.59,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0502,2027-01-05,forecast,30.48,49.12,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
-2026-12-30,g0503,2026-12-23,past,1.1,1.69,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2026-12-24,past,0.84,2.09,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2026-12-25,past,0.12,0.2,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2026-12-26,past,0.07,0.73,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2026-12-27,past,0.2,0.88,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2026-12-28,past,0.95,2.37,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2026-12-29,past,0.61,2.74,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2026-12-30,forecast,1.28,2.83,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2026-12-31,forecast,0.85,3.83,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2027-01-01,forecast,0.52,2.35,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2027-01-02,forecast,0.33,1.37,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2027-01-03,forecast,0.21,2.23,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2027-01-04,forecast,0.44,50.88,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0503,2027-01-05,forecast,2.08,71.11,"Mandaluyong, Pasig, Quezon City, San Juan"
-2026-12-30,g0504,2026-12-23,past,0.19,0.6,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2026-12-24,past,0.12,0.43,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2026-12-25,past,0.02,0.03,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2026-12-26,past,0.01,0.22,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2026-12-27,past,0.12,0.46,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2026-12-28,past,0.55,1.03,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2026-12-29,past,0.1,0.52,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2026-12-30,forecast,0.02,0.23,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2026-12-31,forecast,0.02,0.14,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2027-01-01,forecast,0.01,0.12,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2027-01-02,forecast,0.01,0.07,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2027-01-03,forecast,0.0,0.26,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2027-01-04,forecast,0.16,5.43,"Marikina, Pasig, Quezon City"
-2026-12-30,g0504,2027-01-05,forecast,0.58,6.46,"Marikina, Pasig, Quezon City"
-2026-12-30,g0601,2026-12-23,past,0.09,0.19,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2026-12-24,past,0.03,0.3,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2026-12-25,past,0.01,0.05,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2026-12-26,past,0.0,0.23,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2026-12-27,past,0.01,0.25,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2026-12-28,past,0.05,0.25,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2026-12-29,past,0.01,0.43,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2026-12-30,forecast,0.03,0.41,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2026-12-31,forecast,0.02,0.96,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2027-01-01,forecast,0.01,0.88,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2027-01-02,forecast,0.01,0.4,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2027-01-03,forecast,0.0,1.6,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2027-01-04,forecast,0.04,10.56,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0601,2027-01-05,forecast,0.37,14.67,"Caloocan, Malabon, Manila, Navotas"
-2026-12-30,g0602,2026-12-23,past,0.24,0.41,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2026-12-24,past,0.14,0.69,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2026-12-25,past,0.02,0.14,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2026-12-26,past,0.02,0.63,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2026-12-27,past,0.05,0.4,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2026-12-28,past,0.22,1.19,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2026-12-29,past,0.12,1.21,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2026-12-30,forecast,0.3,0.98,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2026-12-31,forecast,0.15,0.87,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2027-01-01,forecast,0.08,0.41,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2027-01-02,forecast,0.05,0.34,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2027-01-03,forecast,0.03,1.31,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2027-01-04,forecast,0.14,6.36,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0602,2027-01-05,forecast,0.64,9.21,"Caloocan, Malabon, Manila, Quezon City"
-2026-12-30,g0603,2026-12-23,past,0.71,0.91,Quezon City
-2026-12-30,g0603,2026-12-24,past,0.5,1.36,Quezon City
-2026-12-30,g0603,2026-12-25,past,0.08,0.19,Quezon City
-2026-12-30,g0603,2026-12-26,past,0.05,0.58,Quezon City
-2026-12-30,g0603,2026-12-27,past,0.09,0.34,Quezon City
-2026-12-30,g0603,2026-12-28,past,0.46,1.7,Quezon City
-2026-12-30,g0603,2026-12-29,past,0.83,1.88,Quezon City
-2026-12-30,g0603,2026-12-30,forecast,0.77,3.17,Quezon City
-2026-12-30,g0603,2026-12-31,forecast,0.49,3.12,Quezon City
-2026-12-30,g0603,2027-01-01,forecast,0.31,1.77,Quezon City
-2026-12-30,g0603,2027-01-02,forecast,0.21,1.04,Quezon City
-2026-12-30,g0603,2027-01-03,forecast,0.14,1.1,Quezon City
-2026-12-30,g0603,2027-01-04,forecast,0.27,51.12,Quezon City
-2026-12-30,g0603,2027-01-05,forecast,1.45,57.21,Quezon City
-2026-12-30,g0604,2026-12-23,past,0.01,0.01,"Marikina, Quezon City"
-2026-12-30,g0604,2026-12-24,past,0.01,0.02,"Marikina, Quezon City"
-2026-12-30,g0604,2026-12-25,past,0.0,0.01,"Marikina, Quezon City"
-2026-12-30,g0604,2026-12-26,past,0.0,0.01,"Marikina, Quezon City"
-2026-12-30,g0604,2026-12-27,past,0.0,0.01,"Marikina, Quezon City"
-2026-12-30,g0604,2026-12-28,past,0.01,0.02,"Marikina, Quezon City"
-2026-12-30,g0604,2026-12-29,past,0.01,0.02,"Marikina, Quezon City"
-2026-12-30,g0604,2026-12-30,forecast,0.01,0.02,"Marikina, Quezon City"
-2026-12-30,g0604,2026-12-31,forecast,0.01,0.02,"Marikina, Quezon City"
-2026-12-30,g0604,2027-01-01,forecast,0.0,0.02,"Marikina, Quezon City"
-2026-12-30,g0604,2027-01-02,forecast,0.0,0.01,"Marikina, Quezon City"
-2026-12-30,g0604,2027-01-03,forecast,0.0,0.01,"Marikina, Quezon City"
-2026-12-30,g0604,2027-01-04,forecast,0.01,3.79,"Marikina, Quezon City"
-2026-12-30,g0604,2027-01-05,forecast,0.02,2.83,"Marikina, Quezon City"
-2026-12-30,g0605,2026-12-23,past,0.01,0.01,Marikina
-2026-12-30,g0605,2026-12-24,past,0.01,0.02,Marikina
-2026-12-30,g0605,2026-12-25,past,0.0,0.01,Marikina
-2026-12-30,g0605,2026-12-26,past,0.0,0.01,Marikina
-2026-12-30,g0605,2026-12-27,past,0.0,0.01,Marikina
-2026-12-30,g0605,2026-12-28,past,0.01,0.02,Marikina
-2026-12-30,g0605,2026-12-29,past,0.01,0.02,Marikina
-2026-12-30,g0605,2026-12-30,forecast,0.01,0.02,Marikina
-2026-12-30,g0605,2026-12-31,forecast,0.01,0.02,Marikina
-2026-12-30,g0605,2027-01-01,forecast,0.0,0.02,Marikina
-2026-12-30,g0605,2027-01-02,forecast,0.0,0.01,Marikina
-2026-12-30,g0605,2027-01-03,forecast,0.0,0.01,Marikina
-2026-12-30,g0605,2027-01-04,forecast,0.01,3.79,Marikina
-2026-12-30,g0605,2027-01-05,forecast,0.02,2.83,Marikina
-2026-12-30,g0700,2026-12-23,past,0.0,0.0,Navotas
-2026-12-30,g0700,2026-12-24,past,0.0,0.0,Navotas
-2026-12-30,g0700,2026-12-25,past,0.0,0.0,Navotas
-2026-12-30,g0700,2026-12-26,past,0.0,0.0,Navotas
-2026-12-30,g0700,2026-12-27,past,0.0,0.0,Navotas
-2026-12-30,g0700,2026-12-28,past,0.0,0.0,Navotas
-2026-12-30,g0700,2026-12-29,past,0.0,0.0,Navotas
-2026-12-30,g0700,2026-12-30,forecast,0.0,0.0,Navotas
-2026-12-30,g0700,2026-12-31,forecast,0.0,0.0,Navotas
-2026-12-30,g0700,2027-01-01,forecast,0.0,0.0,Navotas
-2026-12-30,g0700,2027-01-02,forecast,0.0,0.0,Navotas
-2026-12-30,g0700,2027-01-03,forecast,0.0,0.0,Navotas
-2026-12-30,g0700,2027-01-04,forecast,0.0,0.05,Navotas
-2026-12-30,g0700,2027-01-05,forecast,0.0,0.2,Navotas
-2026-12-30,g0701,2026-12-23,past,0.09,0.19,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2026-12-24,past,0.03,0.3,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2026-12-25,past,0.01,0.05,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2026-12-26,past,0.0,0.23,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2026-12-27,past,0.01,0.25,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2026-12-28,past,0.05,0.25,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2026-12-29,past,0.01,0.43,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2026-12-30,forecast,0.03,0.41,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2026-12-31,forecast,0.02,0.96,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2027-01-01,forecast,0.01,0.88,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2027-01-02,forecast,0.01,0.4,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2027-01-03,forecast,0.0,1.6,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2027-01-04,forecast,0.04,10.56,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0701,2027-01-05,forecast,0.37,14.67,"Malabon, Navotas, Valenzuela"
-2026-12-30,g0702,2026-12-23,past,0.24,0.41,"Caloocan, Valenzuela"
-2026-12-30,g0702,2026-12-24,past,0.14,0.69,"Caloocan, Valenzuela"
-2026-12-30,g0702,2026-12-25,past,0.02,0.14,"Caloocan, Valenzuela"
-2026-12-30,g0702,2026-12-26,past,0.02,0.63,"Caloocan, Valenzuela"
-2026-12-30,g0702,2026-12-27,past,0.05,0.4,"Caloocan, Valenzuela"
-2026-12-30,g0702,2026-12-28,past,0.22,1.19,"Caloocan, Valenzuela"
-2026-12-30,g0702,2026-12-29,past,0.12,1.21,"Caloocan, Valenzuela"
-2026-12-30,g0702,2026-12-30,forecast,0.3,0.98,"Caloocan, Valenzuela"
-2026-12-30,g0702,2026-12-31,forecast,0.15,0.87,"Caloocan, Valenzuela"
-2026-12-30,g0702,2027-01-01,forecast,0.08,0.41,"Caloocan, Valenzuela"
-2026-12-30,g0702,2027-01-02,forecast,0.05,0.34,"Caloocan, Valenzuela"
-2026-12-30,g0702,2027-01-03,forecast,0.03,1.31,"Caloocan, Valenzuela"
-2026-12-30,g0702,2027-01-04,forecast,0.14,6.36,"Caloocan, Valenzuela"
-2026-12-30,g0702,2027-01-05,forecast,0.64,9.21,"Caloocan, Valenzuela"
-2026-12-30,g0703,2026-12-23,past,0.71,0.91,Quezon City
-2026-12-30,g0703,2026-12-24,past,0.5,1.36,Quezon City
-2026-12-30,g0703,2026-12-25,past,0.08,0.19,Quezon City
-2026-12-30,g0703,2026-12-26,past,0.05,0.58,Quezon City
-2026-12-30,g0703,2026-12-27,past,0.09,0.34,Quezon City
-2026-12-30,g0703,2026-12-28,past,0.46,1.7,Quezon City
-2026-12-30,g0703,2026-12-29,past,0.83,1.88,Quezon City
-2026-12-30,g0703,2026-12-30,forecast,0.77,3.17,Quezon City
-2026-12-30,g0703,2026-12-31,forecast,0.49,3.12,Quezon City
-2026-12-30,g0703,2027-01-01,forecast,0.31,1.77,Quezon City
-2026-12-30,g0703,2027-01-02,forecast,0.21,1.04,Quezon City
-2026-12-30,g0703,2027-01-03,forecast,0.14,1.1,Quezon City
-2026-12-30,g0703,2027-01-04,forecast,0.27,51.12,Quezon City
-2026-12-30,g0703,2027-01-05,forecast,1.45,57.21,Quezon City
-2026-12-30,g0704,2026-12-23,past,0.01,0.01,Quezon City
-2026-12-30,g0704,2026-12-24,past,0.01,0.02,Quezon City
-2026-12-30,g0704,2026-12-25,past,0.0,0.01,Quezon City
-2026-12-30,g0704,2026-12-26,past,0.0,0.01,Quezon City
-2026-12-30,g0704,2026-12-27,past,0.0,0.01,Quezon City
-2026-12-30,g0704,2026-12-28,past,0.01,0.02,Quezon City
-2026-12-30,g0704,2026-12-29,past,0.01,0.02,Quezon City
-2026-12-30,g0704,2026-12-30,forecast,0.01,0.02,Quezon City
-2026-12-30,g0704,2026-12-31,forecast,0.01,0.02,Quezon City
-2026-12-30,g0704,2027-01-01,forecast,0.0,0.02,Quezon City
-2026-12-30,g0704,2027-01-02,forecast,0.0,0.01,Quezon City
-2026-12-30,g0704,2027-01-03,forecast,0.0,0.01,Quezon City
-2026-12-30,g0704,2027-01-04,forecast,0.01,3.79,Quezon City
-2026-12-30,g0704,2027-01-05,forecast,0.02,2.83,Quezon City
-2026-12-30,g0801,2026-12-23,past,0.52,1.28,Valenzuela
-2026-12-30,g0801,2026-12-24,past,0.45,1.42,Valenzuela
-2026-12-30,g0801,2026-12-25,past,0.36,0.41,Valenzuela
-2026-12-30,g0801,2026-12-26,past,0.34,0.91,Valenzuela
-2026-12-30,g0801,2026-12-27,past,0.37,1.39,Valenzuela
-2026-12-30,g0801,2026-12-28,past,0.58,1.07,Valenzuela
-2026-12-30,g0801,2026-12-29,past,0.43,1.05,Valenzuela
-2026-12-30,g0801,2026-12-30,forecast,0.34,3.02,Valenzuela
-2026-12-30,g0801,2026-12-31,forecast,0.33,2.55,Valenzuela
-2026-12-30,g0801,2027-01-01,forecast,0.32,1.48,Valenzuela
-2026-12-30,g0801,2027-01-02,forecast,0.31,0.99,Valenzuela
-2026-12-30,g0801,2027-01-03,forecast,0.31,3.84,Valenzuela
-2026-12-30,g0801,2027-01-04,forecast,0.55,15.87,Valenzuela
-2026-12-30,g0801,2027-01-05,forecast,1.59,15.79,Valenzuela
-2026-12-30,g0802,2026-12-23,past,0.43,0.71,"Caloocan, Valenzuela"
-2026-12-30,g0802,2026-12-24,past,0.37,0.93,"Caloocan, Valenzuela"
-2026-12-30,g0802,2026-12-25,past,0.32,0.32,"Caloocan, Valenzuela"
-2026-12-30,g0802,2026-12-26,past,0.31,0.58,"Caloocan, Valenzuela"
-2026-12-30,g0802,2026-12-27,past,0.34,0.52,"Caloocan, Valenzuela"
-2026-12-30,g0802,2026-12-28,past,0.44,0.57,"Caloocan, Valenzuela"
-2026-12-30,g0802,2026-12-29,past,0.36,0.66,"Caloocan, Valenzuela"
-2026-12-30,g0802,2026-12-30,forecast,0.32,1.46,"Caloocan, Valenzuela"
-2026-12-30,g0802,2026-12-31,forecast,0.31,1.54,"Caloocan, Valenzuela"
-2026-12-30,g0802,2027-01-01,forecast,0.3,0.85,"Caloocan, Valenzuela"
-2026-12-30,g0802,2027-01-02,forecast,0.3,0.58,"Caloocan, Valenzuela"
-2026-12-30,g0802,2027-01-03,forecast,0.29,1.21,"Caloocan, Valenzuela"
-2026-12-30,g0802,2027-01-04,forecast,0.43,6.41,"Caloocan, Valenzuela"
-2026-12-30,g0802,2027-01-05,forecast,0.9,5.19,"Caloocan, Valenzuela"
-2026-12-30,g0803,2026-12-23,past,0.26,0.3,"Caloocan, Quezon City"
-2026-12-30,g0803,2026-12-24,past,0.25,0.32,"Caloocan, Quezon City"
-2026-12-30,g0803,2026-12-25,past,0.23,0.23,"Caloocan, Quezon City"
-2026-12-30,g0803,2026-12-26,past,0.23,0.27,"Caloocan, Quezon City"
-2026-12-30,g0803,2026-12-27,past,0.23,0.25,"Caloocan, Quezon City"
-2026-12-30,g0803,2026-12-28,past,0.25,0.27,"Caloocan, Quezon City"
-2026-12-30,g0803,2026-12-29,past,0.24,0.27,"Caloocan, Quezon City"
-2026-12-30,g0803,2026-12-30,forecast,0.23,0.37,"Caloocan, Quezon City"
-2026-12-30,g0803,2026-12-31,forecast,0.23,0.39,"Caloocan, Quezon City"
-2026-12-30,g0803,2027-01-01,forecast,0.23,0.35,"Caloocan, Quezon City"
-2026-12-30,g0803,2027-01-02,forecast,0.23,0.31,"Caloocan, Quezon City"
-2026-12-30,g0803,2027-01-03,forecast,0.23,0.37,"Caloocan, Quezon City"
-2026-12-30,g0803,2027-01-04,forecast,0.24,1.4,"Caloocan, Quezon City"
-2026-12-30,g0803,2027-01-05,forecast,0.31,1.38,"Caloocan, Quezon City"
-2026-12-30,g0804,2026-12-23,past,0.02,0.02,"Caloocan, Quezon City"
-2026-12-30,g0804,2026-12-24,past,0.02,0.04,"Caloocan, Quezon City"
-2026-12-30,g0804,2026-12-25,past,0.01,0.01,"Caloocan, Quezon City"
-2026-12-30,g0804,2026-12-26,past,0.0,0.02,"Caloocan, Quezon City"
-2026-12-30,g0804,2026-12-27,past,0.01,0.01,"Caloocan, Quezon City"
-2026-12-30,g0804,2026-12-28,past,0.01,0.02,"Caloocan, Quezon City"
-2026-12-30,g0804,2026-12-29,past,0.01,0.02,"Caloocan, Quezon City"
-2026-12-30,g0804,2026-12-30,forecast,0.01,0.19,"Caloocan, Quezon City"
-2026-12-30,g0804,2026-12-31,forecast,0.01,0.16,"Caloocan, Quezon City"
-2026-12-30,g0804,2027-01-01,forecast,0.01,0.1,"Caloocan, Quezon City"
-2026-12-30,g0804,2027-01-02,forecast,0.0,0.07,"Caloocan, Quezon City"
-2026-12-30,g0804,2027-01-03,forecast,0.0,0.06,"Caloocan, Quezon City"
-2026-12-30,g0804,2027-01-04,forecast,0.01,10.99,"Caloocan, Quezon City"
-2026-12-30,g0804,2027-01-05,forecast,0.04,9.0,"Caloocan, Quezon City"
-2026-12-30,g0903,2026-12-23,past,0.26,0.26,Caloocan
-2026-12-30,g0903,2026-12-24,past,0.26,0.26,Caloocan
-2026-12-30,g0903,2026-12-25,past,0.25,0.25,Caloocan
-2026-12-30,g0903,2026-12-26,past,0.25,0.25,Caloocan
-2026-12-30,g0903,2026-12-27,past,0.25,0.25,Caloocan
-2026-12-30,g0903,2026-12-28,past,0.25,0.25,Caloocan
-2026-12-30,g0903,2026-12-29,past,0.25,0.25,Caloocan
-2026-12-30,g0903,2026-12-30,forecast,0.25,0.26,Caloocan
-2026-12-30,g0903,2026-12-31,forecast,0.25,0.32,Caloocan
-2026-12-30,g0903,2027-01-01,forecast,0.24,0.32,Caloocan
-2026-12-30,g0903,2027-01-02,forecast,0.24,0.31,Caloocan
-2026-12-30,g0903,2027-01-03,forecast,0.24,0.28,Caloocan
-2026-12-30,g0903,2027-01-04,forecast,0.24,0.58,Caloocan
-2026-12-30,g0903,2027-01-05,forecast,0.25,0.75,Caloocan
+2026-12-31,g0003,2026-12-24,past,0.01,0.35,Muntinlupa
+2026-12-31,g0003,2026-12-25,past,0.0,0.0,Muntinlupa
+2026-12-31,g0003,2026-12-26,past,0.0,0.0,Muntinlupa
+2026-12-31,g0003,2026-12-27,past,0.01,0.35,Muntinlupa
+2026-12-31,g0003,2026-12-28,past,0.44,0.79,Muntinlupa
+2026-12-31,g0003,2026-12-29,past,0.14,1.12,Muntinlupa
+2026-12-31,g0003,2026-12-30,past,0.06,0.08,Muntinlupa
+2026-12-31,g0003,2026-12-31,forecast,0.0,0.0,Muntinlupa
+2026-12-31,g0003,2027-01-01,forecast,0.0,0.0,Muntinlupa
+2026-12-31,g0003,2027-01-02,forecast,0.0,0.01,Muntinlupa
+2026-12-31,g0003,2027-01-03,forecast,0.0,8.68,Muntinlupa
+2026-12-31,g0003,2027-01-04,forecast,0.0,7.87,Muntinlupa
+2026-12-31,g0003,2027-01-05,forecast,0.0,3.07,Muntinlupa
+2026-12-31,g0003,2027-01-06,forecast,0.01,1.57,Muntinlupa
+2026-12-31,g0102,2026-12-24,past,0.0,0.05,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2026-12-25,past,0.0,0.0,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2026-12-26,past,0.0,0.0,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2026-12-27,past,0.0,0.0,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2026-12-28,past,0.27,0.52,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2026-12-29,past,0.04,0.2,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2026-12-30,past,0.02,0.02,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2026-12-31,forecast,0.0,0.0,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2027-01-01,forecast,0.0,0.0,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2027-01-02,forecast,0.0,0.0,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2027-01-03,forecast,0.0,5.55,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2027-01-04,forecast,0.0,7.04,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2027-01-05,forecast,0.0,5.68,"Las Piñas, Muntinlupa"
+2026-12-31,g0102,2027-01-06,forecast,0.0,3.31,"Las Piñas, Muntinlupa"
+2026-12-31,g0103,2026-12-24,past,0.03,0.1,Muntinlupa
+2026-12-31,g0103,2026-12-25,past,0.0,0.0,Muntinlupa
+2026-12-31,g0103,2026-12-26,past,0.02,0.04,Muntinlupa
+2026-12-31,g0103,2026-12-27,past,0.03,0.1,Muntinlupa
+2026-12-31,g0103,2026-12-28,past,0.02,0.12,Muntinlupa
+2026-12-31,g0103,2026-12-29,past,0.02,0.08,Muntinlupa
+2026-12-31,g0103,2026-12-30,past,0.15,0.16,Muntinlupa
+2026-12-31,g0103,2026-12-31,forecast,0.0,0.0,Muntinlupa
+2026-12-31,g0103,2027-01-01,forecast,0.0,0.0,Muntinlupa
+2026-12-31,g0103,2027-01-02,forecast,0.0,0.0,Muntinlupa
+2026-12-31,g0103,2027-01-03,forecast,0.0,0.09,Muntinlupa
+2026-12-31,g0103,2027-01-04,forecast,0.0,9.69,Muntinlupa
+2026-12-31,g0103,2027-01-05,forecast,0.0,22.28,Muntinlupa
+2026-12-31,g0103,2027-01-06,forecast,0.0,32.65,Muntinlupa
+2026-12-31,g0201,2026-12-24,past,0.03,0.14,Las Piñas
+2026-12-31,g0201,2026-12-25,past,0.0,0.01,Las Piñas
+2026-12-31,g0201,2026-12-26,past,0.0,0.07,Las Piñas
+2026-12-31,g0201,2026-12-27,past,0.02,0.12,Las Piñas
+2026-12-31,g0201,2026-12-28,past,0.17,0.45,Las Piñas
+2026-12-31,g0201,2026-12-29,past,0.08,0.26,Las Piñas
+2026-12-31,g0201,2026-12-30,past,0.02,0.05,Las Piñas
+2026-12-31,g0201,2026-12-31,forecast,0.0,0.0,Las Piñas
+2026-12-31,g0201,2027-01-01,forecast,0.0,0.0,Las Piñas
+2026-12-31,g0201,2027-01-02,forecast,0.0,0.09,Las Piñas
+2026-12-31,g0201,2027-01-03,forecast,0.0,5.15,Las Piñas
+2026-12-31,g0201,2027-01-04,forecast,0.0,6.52,Las Piñas
+2026-12-31,g0201,2027-01-05,forecast,0.01,3.56,Las Piñas
+2026-12-31,g0201,2027-01-06,forecast,0.02,2.03,Las Piñas
+2026-12-31,g0202,2026-12-24,past,0.0,0.05,"Las Piñas, Parañaque"
+2026-12-31,g0202,2026-12-25,past,0.0,0.0,"Las Piñas, Parañaque"
+2026-12-31,g0202,2026-12-26,past,0.0,0.0,"Las Piñas, Parañaque"
+2026-12-31,g0202,2026-12-27,past,0.0,0.0,"Las Piñas, Parañaque"
+2026-12-31,g0202,2026-12-28,past,0.27,0.52,"Las Piñas, Parañaque"
+2026-12-31,g0202,2026-12-29,past,0.04,0.2,"Las Piñas, Parañaque"
+2026-12-31,g0202,2026-12-30,past,0.02,0.02,"Las Piñas, Parañaque"
+2026-12-31,g0202,2026-12-31,forecast,0.0,0.0,"Las Piñas, Parañaque"
+2026-12-31,g0202,2027-01-01,forecast,0.0,0.0,"Las Piñas, Parañaque"
+2026-12-31,g0202,2027-01-02,forecast,0.0,0.0,"Las Piñas, Parañaque"
+2026-12-31,g0202,2027-01-03,forecast,0.0,5.55,"Las Piñas, Parañaque"
+2026-12-31,g0202,2027-01-04,forecast,0.0,7.04,"Las Piñas, Parañaque"
+2026-12-31,g0202,2027-01-05,forecast,0.0,5.68,"Las Piñas, Parañaque"
+2026-12-31,g0202,2027-01-06,forecast,0.0,3.31,"Las Piñas, Parañaque"
+2026-12-31,g0203,2026-12-24,past,0.03,0.1,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2026-12-25,past,0.0,0.0,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2026-12-26,past,0.02,0.04,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2026-12-27,past,0.03,0.1,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2026-12-28,past,0.02,0.12,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2026-12-29,past,0.02,0.08,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2026-12-30,past,0.15,0.16,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2026-12-31,forecast,0.0,0.0,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2027-01-01,forecast,0.0,0.0,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2027-01-02,forecast,0.0,0.0,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2027-01-03,forecast,0.0,0.09,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2027-01-04,forecast,0.0,9.69,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2027-01-05,forecast,0.0,22.28,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0203,2027-01-06,forecast,0.0,32.65,"Muntinlupa, Parañaque, Taguig"
+2026-12-31,g0302,2026-12-24,past,0.0,0.02,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2026-12-25,past,0.0,0.0,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2026-12-26,past,0.0,0.01,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2026-12-27,past,0.0,0.02,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2026-12-28,past,0.02,0.05,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2026-12-29,past,0.0,0.02,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2026-12-30,past,0.0,0.01,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2026-12-31,forecast,0.0,0.0,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2027-01-01,forecast,0.0,0.0,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2027-01-02,forecast,0.0,0.01,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2027-01-03,forecast,0.0,0.77,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2027-01-04,forecast,0.0,2.22,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2027-01-05,forecast,0.0,2.8,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0302,2027-01-06,forecast,0.0,4.11,"Las Piñas, Parañaque, Pasay City"
+2026-12-31,g0303,2026-12-24,past,42.65,42.95,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2026-12-25,past,41.85,41.85,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2026-12-26,past,41.07,41.17,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2026-12-27,past,40.02,40.3,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2026-12-28,past,39.83,40.02,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2026-12-29,past,39.83,40.02,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2026-12-30,past,39.27,39.55,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2026-12-31,forecast,37.82,37.82,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2027-01-01,forecast,37.02,37.11,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2027-01-02,forecast,36.41,36.5,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2027-01-03,forecast,35.81,40.11,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2027-01-04,forecast,35.14,44.92,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2027-01-05,forecast,34.32,45.67,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0303,2027-01-06,forecast,33.83,46.64,"Parañaque, Pasay City, Taguig"
+2026-12-31,g0304,2026-12-24,past,0.06,0.29,Taguig
+2026-12-31,g0304,2026-12-25,past,0.01,0.01,Taguig
+2026-12-31,g0304,2026-12-26,past,0.01,0.09,Taguig
+2026-12-31,g0304,2026-12-27,past,0.06,0.13,Taguig
+2026-12-31,g0304,2026-12-28,past,0.33,0.33,Taguig
+2026-12-31,g0304,2026-12-29,past,0.04,0.09,Taguig
+2026-12-31,g0304,2026-12-30,past,0.0,0.14,Taguig
+2026-12-31,g0304,2026-12-31,forecast,0.0,0.01,Taguig
+2026-12-31,g0304,2027-01-01,forecast,0.0,0.02,Taguig
+2026-12-31,g0304,2027-01-02,forecast,0.0,0.01,Taguig
+2026-12-31,g0304,2027-01-03,forecast,0.0,2.98,Taguig
+2026-12-31,g0304,2027-01-04,forecast,0.0,2.83,Taguig
+2026-12-31,g0304,2027-01-05,forecast,0.02,11.68,Taguig
+2026-12-31,g0304,2027-01-06,forecast,0.04,4.35,Taguig
+2026-12-31,g0402,2026-12-24,past,35.81,37.9,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2026-12-25,past,34.89,34.97,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2026-12-26,past,33.99,34.4,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2026-12-27,past,32.65,33.36,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2026-12-28,past,32.96,33.36,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2026-12-29,past,33.99,37.37,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2026-12-30,past,33.51,34.16,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2026-12-31,forecast,30.99,31.06,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2027-01-01,forecast,29.97,30.26,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2027-01-02,forecast,29.34,30.48,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2027-01-03,forecast,28.72,37.82,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2027-01-04,forecast,28.04,49.12,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2027-01-05,forecast,26.86,47.19,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0402,2027-01-06,forecast,26.61,53.58,"Makati, Manila, Parañaque, Pasay City"
+2026-12-31,g0403,2026-12-24,past,0.84,2.09,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2026-12-25,past,0.12,0.2,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2026-12-26,past,0.07,0.73,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2026-12-27,past,0.2,0.88,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2026-12-28,past,0.95,2.37,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2026-12-29,past,0.61,2.74,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2026-12-30,past,1.28,2.83,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2026-12-31,forecast,0.68,0.87,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2027-01-01,forecast,0.36,0.98,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2027-01-02,forecast,0.18,1.06,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2027-01-03,forecast,0.09,25.61,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2027-01-04,forecast,0.06,34.56,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2027-01-05,forecast,0.13,122.03,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0403,2027-01-06,forecast,0.26,167.27,"Makati, Mandaluyong, Pasig, Pateros, Taguig"
+2026-12-31,g0404,2026-12-24,past,0.12,0.43,"Pasig, Taguig"
+2026-12-31,g0404,2026-12-25,past,0.02,0.03,"Pasig, Taguig"
+2026-12-31,g0404,2026-12-26,past,0.01,0.22,"Pasig, Taguig"
+2026-12-31,g0404,2026-12-27,past,0.12,0.46,"Pasig, Taguig"
+2026-12-31,g0404,2026-12-28,past,0.55,1.03,"Pasig, Taguig"
+2026-12-31,g0404,2026-12-29,past,0.1,0.52,"Pasig, Taguig"
+2026-12-31,g0404,2026-12-30,past,0.02,0.23,"Pasig, Taguig"
+2026-12-31,g0404,2026-12-31,forecast,0.02,0.02,"Pasig, Taguig"
+2026-12-31,g0404,2027-01-01,forecast,0.01,0.1,"Pasig, Taguig"
+2026-12-31,g0404,2027-01-02,forecast,0.01,0.06,"Pasig, Taguig"
+2026-12-31,g0404,2027-01-03,forecast,0.0,3.94,"Pasig, Taguig"
+2026-12-31,g0404,2027-01-04,forecast,0.01,3.03,"Pasig, Taguig"
+2026-12-31,g0404,2027-01-05,forecast,0.07,14.17,"Pasig, Taguig"
+2026-12-31,g0404,2027-01-06,forecast,0.1,7.49,"Pasig, Taguig"
+2026-12-31,g0501,2026-12-24,past,32.5,33.91,Manila
+2026-12-31,g0501,2026-12-25,past,30.62,31.06,Manila
+2026-12-31,g0501,2026-12-26,past,29.48,30.77,Manila
+2026-12-31,g0501,2026-12-27,past,27.38,29.2,Manila
+2026-12-31,g0501,2026-12-28,past,28.11,28.92,Manila
+2026-12-31,g0501,2026-12-29,past,30.7,33.51,Manila
+2026-12-31,g0501,2026-12-30,past,32.42,34.24,Manila
+2026-12-31,g0501,2026-12-31,forecast,27.31,27.71,Manila
+2026-12-31,g0501,2027-01-01,forecast,25.42,26.42,Manila
+2026-12-31,g0501,2027-01-02,forecast,24.35,26.86,Manila
+2026-12-31,g0501,2027-01-03,forecast,23.49,53.7,Manila
+2026-12-31,g0501,2027-01-04,forecast,22.55,74.68,Manila
+2026-12-31,g0501,2027-01-05,forecast,20.93,70.45,Manila
+2026-12-31,g0501,2027-01-06,forecast,20.63,97.63,Manila
+2026-12-31,g0502,2026-12-24,past,35.81,37.9,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2026-12-25,past,34.89,34.97,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2026-12-26,past,33.99,34.4,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2026-12-27,past,32.65,33.36,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2026-12-28,past,32.96,33.36,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2026-12-29,past,33.99,37.37,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2026-12-30,past,33.51,34.16,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2026-12-31,forecast,30.99,31.06,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2027-01-01,forecast,29.97,30.26,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2027-01-02,forecast,29.34,30.48,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2027-01-03,forecast,28.72,37.82,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2027-01-04,forecast,28.04,49.12,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2027-01-05,forecast,26.86,47.19,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0502,2027-01-06,forecast,26.61,53.58,"Makati, Mandaluyong, Manila, Quezon City, San Juan"
+2026-12-31,g0503,2026-12-24,past,0.84,2.09,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2026-12-25,past,0.12,0.2,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2026-12-26,past,0.07,0.73,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2026-12-27,past,0.2,0.88,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2026-12-28,past,0.95,2.37,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2026-12-29,past,0.61,2.74,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2026-12-30,past,1.28,2.83,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2026-12-31,forecast,0.68,0.87,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2027-01-01,forecast,0.36,0.98,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2027-01-02,forecast,0.18,1.06,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2027-01-03,forecast,0.09,25.61,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2027-01-04,forecast,0.06,34.56,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2027-01-05,forecast,0.13,122.03,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0503,2027-01-06,forecast,0.26,167.27,"Mandaluyong, Pasig, Quezon City, San Juan"
+2026-12-31,g0504,2026-12-24,past,0.12,0.43,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2026-12-25,past,0.02,0.03,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2026-12-26,past,0.01,0.22,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2026-12-27,past,0.12,0.46,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2026-12-28,past,0.55,1.03,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2026-12-29,past,0.1,0.52,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2026-12-30,past,0.02,0.23,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2026-12-31,forecast,0.02,0.02,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2027-01-01,forecast,0.01,0.1,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2027-01-02,forecast,0.01,0.06,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2027-01-03,forecast,0.0,3.94,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2027-01-04,forecast,0.01,3.03,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2027-01-05,forecast,0.07,14.17,"Marikina, Pasig, Quezon City"
+2026-12-31,g0504,2027-01-06,forecast,0.1,7.49,"Marikina, Pasig, Quezon City"
+2026-12-31,g0601,2026-12-24,past,0.03,0.3,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2026-12-25,past,0.01,0.05,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2026-12-26,past,0.0,0.23,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2026-12-27,past,0.01,0.25,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2026-12-28,past,0.05,0.25,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2026-12-29,past,0.01,0.43,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2026-12-30,past,0.03,0.41,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2026-12-31,forecast,0.15,0.26,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2027-01-01,forecast,0.05,0.21,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2027-01-02,forecast,0.02,0.31,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2027-01-03,forecast,0.01,13.26,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2027-01-04,forecast,0.01,14.74,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2027-01-05,forecast,0.02,14.56,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0601,2027-01-06,forecast,0.04,27.51,"Caloocan, Malabon, Manila, Navotas"
+2026-12-31,g0602,2026-12-24,past,0.14,0.69,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2026-12-25,past,0.02,0.14,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2026-12-26,past,0.02,0.63,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2026-12-27,past,0.05,0.4,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2026-12-28,past,0.22,1.19,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2026-12-29,past,0.12,1.21,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2026-12-30,past,0.3,0.98,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2026-12-31,forecast,0.27,0.45,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2027-01-01,forecast,0.12,0.41,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2027-01-02,forecast,0.06,0.51,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2027-01-03,forecast,0.03,8.71,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2027-01-04,forecast,0.02,5.34,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2027-01-05,forecast,0.08,9.07,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0602,2027-01-06,forecast,0.12,12.58,"Caloocan, Malabon, Manila, Quezon City"
+2026-12-31,g0603,2026-12-24,past,0.5,1.36,Quezon City
+2026-12-31,g0603,2026-12-25,past,0.08,0.19,Quezon City
+2026-12-31,g0603,2026-12-26,past,0.05,0.58,Quezon City
+2026-12-31,g0603,2026-12-27,past,0.09,0.34,Quezon City
+2026-12-31,g0603,2026-12-28,past,0.46,1.7,Quezon City
+2026-12-31,g0603,2026-12-29,past,0.83,1.88,Quezon City
+2026-12-31,g0603,2026-12-30,past,0.77,3.17,Quezon City
+2026-12-31,g0603,2026-12-31,forecast,0.4,0.58,Quezon City
+2026-12-31,g0603,2027-01-01,forecast,0.21,0.68,Quezon City
+2026-12-31,g0603,2027-01-02,forecast,0.12,0.47,Quezon City
+2026-12-31,g0603,2027-01-03,forecast,0.07,18.1,Quezon City
+2026-12-31,g0603,2027-01-04,forecast,0.05,19.65,Quezon City
+2026-12-31,g0603,2027-01-05,forecast,0.1,113.55,Quezon City
+2026-12-31,g0603,2027-01-06,forecast,0.16,140.91,Quezon City
+2026-12-31,g0604,2026-12-24,past,0.01,0.02,"Marikina, Quezon City"
+2026-12-31,g0604,2026-12-25,past,0.0,0.01,"Marikina, Quezon City"
+2026-12-31,g0604,2026-12-26,past,0.0,0.01,"Marikina, Quezon City"
+2026-12-31,g0604,2026-12-27,past,0.0,0.01,"Marikina, Quezon City"
+2026-12-31,g0604,2026-12-28,past,0.01,0.02,"Marikina, Quezon City"
+2026-12-31,g0604,2026-12-29,past,0.01,0.02,"Marikina, Quezon City"
+2026-12-31,g0604,2026-12-30,past,0.01,0.02,"Marikina, Quezon City"
+2026-12-31,g0604,2026-12-31,forecast,0.01,0.01,"Marikina, Quezon City"
+2026-12-31,g0604,2027-01-01,forecast,0.0,0.01,"Marikina, Quezon City"
+2026-12-31,g0604,2027-01-02,forecast,0.0,0.01,"Marikina, Quezon City"
+2026-12-31,g0604,2027-01-03,forecast,0.0,2.0,"Marikina, Quezon City"
+2026-12-31,g0604,2027-01-04,forecast,0.0,1.05,"Marikina, Quezon City"
+2026-12-31,g0604,2027-01-05,forecast,0.0,9.05,"Marikina, Quezon City"
+2026-12-31,g0604,2027-01-06,forecast,0.01,9.33,"Marikina, Quezon City"
+2026-12-31,g0605,2026-12-24,past,0.01,0.02,Marikina
+2026-12-31,g0605,2026-12-25,past,0.0,0.01,Marikina
+2026-12-31,g0605,2026-12-26,past,0.0,0.01,Marikina
+2026-12-31,g0605,2026-12-27,past,0.0,0.01,Marikina
+2026-12-31,g0605,2026-12-28,past,0.01,0.02,Marikina
+2026-12-31,g0605,2026-12-29,past,0.01,0.02,Marikina
+2026-12-31,g0605,2026-12-30,past,0.01,0.02,Marikina
+2026-12-31,g0605,2026-12-31,forecast,0.01,0.01,Marikina
+2026-12-31,g0605,2027-01-01,forecast,0.0,0.01,Marikina
+2026-12-31,g0605,2027-01-02,forecast,0.0,0.01,Marikina
+2026-12-31,g0605,2027-01-03,forecast,0.0,2.0,Marikina
+2026-12-31,g0605,2027-01-04,forecast,0.0,1.05,Marikina
+2026-12-31,g0605,2027-01-05,forecast,0.0,9.05,Marikina
+2026-12-31,g0605,2027-01-06,forecast,0.01,9.33,Marikina
+2026-12-31,g0700,2026-12-24,past,0.0,0.0,Navotas
+2026-12-31,g0700,2026-12-25,past,0.0,0.0,Navotas
+2026-12-31,g0700,2026-12-26,past,0.0,0.0,Navotas
+2026-12-31,g0700,2026-12-27,past,0.0,0.0,Navotas
+2026-12-31,g0700,2026-12-28,past,0.0,0.0,Navotas
+2026-12-31,g0700,2026-12-29,past,0.0,0.0,Navotas
+2026-12-31,g0700,2026-12-30,past,0.0,0.0,Navotas
+2026-12-31,g0700,2026-12-31,forecast,0.0,0.0,Navotas
+2026-12-31,g0700,2027-01-01,forecast,0.0,0.0,Navotas
+2026-12-31,g0700,2027-01-02,forecast,0.0,0.0,Navotas
+2026-12-31,g0700,2027-01-03,forecast,0.0,0.08,Navotas
+2026-12-31,g0700,2027-01-04,forecast,0.0,0.26,Navotas
+2026-12-31,g0700,2027-01-05,forecast,0.0,0.42,Navotas
+2026-12-31,g0700,2027-01-06,forecast,0.0,0.52,Navotas
+2026-12-31,g0701,2026-12-24,past,0.03,0.3,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2026-12-25,past,0.01,0.05,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2026-12-26,past,0.0,0.23,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2026-12-27,past,0.01,0.25,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2026-12-28,past,0.05,0.25,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2026-12-29,past,0.01,0.43,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2026-12-30,past,0.03,0.41,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2026-12-31,forecast,0.15,0.26,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2027-01-01,forecast,0.05,0.21,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2027-01-02,forecast,0.02,0.31,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2027-01-03,forecast,0.01,13.26,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2027-01-04,forecast,0.01,14.74,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2027-01-05,forecast,0.02,14.56,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0701,2027-01-06,forecast,0.04,27.51,"Malabon, Navotas, Valenzuela"
+2026-12-31,g0702,2026-12-24,past,0.14,0.69,"Caloocan, Valenzuela"
+2026-12-31,g0702,2026-12-25,past,0.02,0.14,"Caloocan, Valenzuela"
+2026-12-31,g0702,2026-12-26,past,0.02,0.63,"Caloocan, Valenzuela"
+2026-12-31,g0702,2026-12-27,past,0.05,0.4,"Caloocan, Valenzuela"
+2026-12-31,g0702,2026-12-28,past,0.22,1.19,"Caloocan, Valenzuela"
+2026-12-31,g0702,2026-12-29,past,0.12,1.21,"Caloocan, Valenzuela"
+2026-12-31,g0702,2026-12-30,past,0.3,0.98,"Caloocan, Valenzuela"
+2026-12-31,g0702,2026-12-31,forecast,0.27,0.45,"Caloocan, Valenzuela"
+2026-12-31,g0702,2027-01-01,forecast,0.12,0.41,"Caloocan, Valenzuela"
+2026-12-31,g0702,2027-01-02,forecast,0.06,0.51,"Caloocan, Valenzuela"
+2026-12-31,g0702,2027-01-03,forecast,0.03,8.71,"Caloocan, Valenzuela"
+2026-12-31,g0702,2027-01-04,forecast,0.02,5.34,"Caloocan, Valenzuela"
+2026-12-31,g0702,2027-01-05,forecast,0.08,9.07,"Caloocan, Valenzuela"
+2026-12-31,g0702,2027-01-06,forecast,0.12,12.58,"Caloocan, Valenzuela"
+2026-12-31,g0703,2026-12-24,past,0.5,1.36,Quezon City
+2026-12-31,g0703,2026-12-25,past,0.08,0.19,Quezon City
+2026-12-31,g0703,2026-12-26,past,0.05,0.58,Quezon City
+2026-12-31,g0703,2026-12-27,past,0.09,0.34,Quezon City
+2026-12-31,g0703,2026-12-28,past,0.46,1.7,Quezon City
+2026-12-31,g0703,2026-12-29,past,0.83,1.88,Quezon City
+2026-12-31,g0703,2026-12-30,past,0.77,3.17,Quezon City
+2026-12-31,g0703,2026-12-31,forecast,0.4,0.58,Quezon City
+2026-12-31,g0703,2027-01-01,forecast,0.21,0.68,Quezon City
+2026-12-31,g0703,2027-01-02,forecast,0.12,0.47,Quezon City
+2026-12-31,g0703,2027-01-03,forecast,0.07,18.1,Quezon City
+2026-12-31,g0703,2027-01-04,forecast,0.05,19.65,Quezon City
+2026-12-31,g0703,2027-01-05,forecast,0.1,113.55,Quezon City
+2026-12-31,g0703,2027-01-06,forecast,0.16,140.91,Quezon City
+2026-12-31,g0704,2026-12-24,past,0.01,0.02,Quezon City
+2026-12-31,g0704,2026-12-25,past,0.0,0.01,Quezon City
+2026-12-31,g0704,2026-12-26,past,0.0,0.01,Quezon City
+2026-12-31,g0704,2026-12-27,past,0.0,0.01,Quezon City
+2026-12-31,g0704,2026-12-28,past,0.01,0.02,Quezon City
+2026-12-31,g0704,2026-12-29,past,0.01,0.02,Quezon City
+2026-12-31,g0704,2026-12-30,past,0.01,0.02,Quezon City
+2026-12-31,g0704,2026-12-31,forecast,0.01,0.01,Quezon City
+2026-12-31,g0704,2027-01-01,forecast,0.0,0.01,Quezon City
+2026-12-31,g0704,2027-01-02,forecast,0.0,0.01,Quezon City
+2026-12-31,g0704,2027-01-03,forecast,0.0,2.0,Quezon City
+2026-12-31,g0704,2027-01-04,forecast,0.0,1.05,Quezon City
+2026-12-31,g0704,2027-01-05,forecast,0.0,9.05,Quezon City
+2026-12-31,g0704,2027-01-06,forecast,0.01,9.33,Quezon City
+2026-12-31,g0801,2026-12-24,past,0.45,1.42,Valenzuela
+2026-12-31,g0801,2026-12-25,past,0.36,0.41,Valenzuela
+2026-12-31,g0801,2026-12-26,past,0.34,0.91,Valenzuela
+2026-12-31,g0801,2026-12-27,past,0.37,1.39,Valenzuela
+2026-12-31,g0801,2026-12-28,past,0.58,1.07,Valenzuela
+2026-12-31,g0801,2026-12-29,past,0.43,1.05,Valenzuela
+2026-12-31,g0801,2026-12-30,past,0.34,3.02,Valenzuela
+2026-12-31,g0801,2026-12-31,forecast,1.12,1.82,Valenzuela
+2026-12-31,g0801,2027-01-01,forecast,0.63,1.23,Valenzuela
+2026-12-31,g0801,2027-01-02,forecast,0.49,0.93,Valenzuela
+2026-12-31,g0801,2027-01-03,forecast,0.41,11.27,Valenzuela
+2026-12-31,g0801,2027-01-04,forecast,0.37,10.38,Valenzuela
+2026-12-31,g0801,2027-01-05,forecast,0.51,16.46,Valenzuela
+2026-12-31,g0801,2027-01-06,forecast,0.58,21.44,Valenzuela
+2026-12-31,g0802,2026-12-24,past,0.37,0.93,"Caloocan, Valenzuela"
+2026-12-31,g0802,2026-12-25,past,0.32,0.32,"Caloocan, Valenzuela"
+2026-12-31,g0802,2026-12-26,past,0.31,0.58,"Caloocan, Valenzuela"
+2026-12-31,g0802,2026-12-27,past,0.34,0.52,"Caloocan, Valenzuela"
+2026-12-31,g0802,2026-12-28,past,0.44,0.57,"Caloocan, Valenzuela"
+2026-12-31,g0802,2026-12-29,past,0.36,0.66,"Caloocan, Valenzuela"
+2026-12-31,g0802,2026-12-30,past,0.32,1.46,"Caloocan, Valenzuela"
+2026-12-31,g0802,2026-12-31,forecast,0.62,0.94,"Caloocan, Valenzuela"
+2026-12-31,g0802,2027-01-01,forecast,0.43,0.67,"Caloocan, Valenzuela"
+2026-12-31,g0802,2027-01-02,forecast,0.36,0.58,"Caloocan, Valenzuela"
+2026-12-31,g0802,2027-01-03,forecast,0.33,4.06,"Caloocan, Valenzuela"
+2026-12-31,g0802,2027-01-04,forecast,0.33,3.37,"Caloocan, Valenzuela"
+2026-12-31,g0802,2027-01-05,forecast,0.4,6.91,"Caloocan, Valenzuela"
+2026-12-31,g0802,2027-01-06,forecast,0.43,7.93,"Caloocan, Valenzuela"
+2026-12-31,g0803,2026-12-24,past,0.25,0.32,"Caloocan, Quezon City"
+2026-12-31,g0803,2026-12-25,past,0.23,0.23,"Caloocan, Quezon City"
+2026-12-31,g0803,2026-12-26,past,0.23,0.27,"Caloocan, Quezon City"
+2026-12-31,g0803,2026-12-27,past,0.23,0.25,"Caloocan, Quezon City"
+2026-12-31,g0803,2026-12-28,past,0.25,0.27,"Caloocan, Quezon City"
+2026-12-31,g0803,2026-12-29,past,0.24,0.27,"Caloocan, Quezon City"
+2026-12-31,g0803,2026-12-30,past,0.23,0.37,"Caloocan, Quezon City"
+2026-12-31,g0803,2026-12-31,forecast,0.3,0.33,"Caloocan, Quezon City"
+2026-12-31,g0803,2027-01-01,forecast,0.26,0.31,"Caloocan, Quezon City"
+2026-12-31,g0803,2027-01-02,forecast,0.24,0.28,"Caloocan, Quezon City"
+2026-12-31,g0803,2027-01-03,forecast,0.23,0.7,"Caloocan, Quezon City"
+2026-12-31,g0803,2027-01-04,forecast,0.23,0.76,"Caloocan, Quezon City"
+2026-12-31,g0803,2027-01-05,forecast,0.24,1.25,"Caloocan, Quezon City"
+2026-12-31,g0803,2027-01-06,forecast,0.25,1.8,"Caloocan, Quezon City"
+2026-12-31,g0804,2026-12-24,past,0.02,0.04,"Caloocan, Quezon City"
+2026-12-31,g0804,2026-12-25,past,0.01,0.01,"Caloocan, Quezon City"
+2026-12-31,g0804,2026-12-26,past,0.0,0.02,"Caloocan, Quezon City"
+2026-12-31,g0804,2026-12-27,past,0.01,0.01,"Caloocan, Quezon City"
+2026-12-31,g0804,2026-12-28,past,0.01,0.02,"Caloocan, Quezon City"
+2026-12-31,g0804,2026-12-29,past,0.01,0.02,"Caloocan, Quezon City"
+2026-12-31,g0804,2026-12-30,past,0.01,0.19,"Caloocan, Quezon City"
+2026-12-31,g0804,2026-12-31,forecast,0.02,0.03,"Caloocan, Quezon City"
+2026-12-31,g0804,2027-01-01,forecast,0.01,0.03,"Caloocan, Quezon City"
+2026-12-31,g0804,2027-01-02,forecast,0.01,0.02,"Caloocan, Quezon City"
+2026-12-31,g0804,2027-01-03,forecast,0.01,1.62,"Caloocan, Quezon City"
+2026-12-31,g0804,2027-01-04,forecast,0.01,1.84,"Caloocan, Quezon City"
+2026-12-31,g0804,2027-01-05,forecast,0.01,10.38,"Caloocan, Quezon City"
+2026-12-31,g0804,2027-01-06,forecast,0.01,15.37,"Caloocan, Quezon City"
+2026-12-31,g0903,2026-12-24,past,0.26,0.26,Caloocan
+2026-12-31,g0903,2026-12-25,past,0.25,0.25,Caloocan
+2026-12-31,g0903,2026-12-26,past,0.25,0.25,Caloocan
+2026-12-31,g0903,2026-12-27,past,0.25,0.25,Caloocan
+2026-12-31,g0903,2026-12-28,past,0.25,0.25,Caloocan
+2026-12-31,g0903,2026-12-29,past,0.25,0.25,Caloocan
+2026-12-31,g0903,2026-12-30,past,0.25,0.26,Caloocan
+2026-12-31,g0903,2026-12-31,forecast,0.3,0.3,Caloocan
+2026-12-31,g0903,2027-01-01,forecast,0.26,0.3,Caloocan
+2026-12-31,g0903,2027-01-02,forecast,0.25,0.28,Caloocan
+2026-12-31,g0903,2027-01-03,forecast,0.25,0.26,Caloocan
+2026-12-31,g0903,2027-01-04,forecast,0.25,0.38,Caloocan
+2026-12-31,g0903,2027-01-05,forecast,0.25,0.45,Caloocan
+2026-12-31,g0903,2027-01-06,forecast,0.25,0.64,Caloocan
